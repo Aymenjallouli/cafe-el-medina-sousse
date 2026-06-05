@@ -1,0 +1,57 @@
+{
+  "name": "Café El Médina",
+  "category": "Café / Salon de thé",
+  "city": "Sousse",
+  "address": "Rue de la Médina, Sousse 4000",
+  "phone": "+216 73 000 000",
+  "whatsapp": "21673000000",
+  "rating": 4.7,
+  "reviews_count": 142,
+  "hours": "Tous les jours · 7h00 – 23h00",
+  "has_website": false,
+  "services": [
+    {
+      "name": "Café & boissons chaudes",
+      "price_from": 2,
+      "currency": "DT"
+    },
+    {
+      "name": "Pâtisseries tunisiennes",
+      "price_from": 3,
+      "currency": "DT"
+    },
+    {
+      "name": "Petit-déjeuner & brunch",
+      "price_from": 8,
+      "currency": "DT"
+    },
+    {
+      "name": "Jus & smoothies frais",
+      "price_from": 5,
+      "currency": "DT"
+    }
+  ],
+  "photos": [
+    "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1600&q=80",
+    "https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=600&q=80",
+    "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80"
+  ],
+  "reviews": [
+    {
+      "author": "Mehdi K.",
+      "rating": 5,
+      "text": "Ambiance authentique, le meilleur café de Sousse. Terrasse magnifique !"
+    },
+    {
+      "author": "Leila B.",
+      "rating": 5,
+      "text": "Pâtisseries délicieuses et personnel adorable. Mon endroit préféré."
+    },
+    {
+      "author": "Karim Z.",
+      "rating": 4,
+      "text": "Très bon café, cadre agréable au cœur de la médina."
+    }
+  ],
+  "maps_query": "Médina Sousse Tunisie"
+}
